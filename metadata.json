@@ -1,0 +1,6 @@
+{
+  "name": "GrunderwerbCue",
+  "description": "German Grunderwerbsteuer by Bundesland (16 States), Kaufnebenkosten & State Comparison Calculator (Notar, Grundbuch, Makler, Grundsteuer) — 100% client-side.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

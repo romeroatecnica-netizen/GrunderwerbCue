@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grunderwerbcue.bastelar.com/sitemap.xml
