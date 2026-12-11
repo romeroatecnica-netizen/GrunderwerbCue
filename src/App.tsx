@@ -157,7 +157,7 @@ export default function App() {
       <footer className="no-print border-t border-slate-200 bg-white py-6">
         <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-4 px-4 text-xs text-slate-500 sm:px-6">
           <span>{t.footerCopyright}</span>
-          <span>https://grunderwerbcue.bastelar.com</span>
+          <span>https://bastelar.com/de/grunderwerbsteuer/</span>
         </div>
       </footer>
     </div>

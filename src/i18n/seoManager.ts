@@ -1,6 +1,6 @@
 import { SUPPORTED_LANGS, SupportedLang, LANG_LABELS, TRANSLATIONS } from './translations';
 
-export const CANONICAL_ORIGIN = 'https://grunderwerbcue.bastelar.com';
+export const CANONICAL_ORIGIN = 'https://bastelar.com/de/grunderwerbsteuer';
 
 export function isSupportedLang(value: string | null | undefined): value is SupportedLang {
   return Boolean(value && (SUPPORTED_LANGS as readonly string[]).includes(value));
@@ -96,8 +96,10 @@ export function syncHeadSeo(lang: SupportedLang): void {
     '@graph': [
       {
         '@type': 'WebApplication',
+        '@id': canonicalUrl,
         name: 'GrunderwerbCue',
         url: canonicalUrl,
+        mainEntityOfPage: canonicalUrl,
         inLanguage: lang,
         applicationCategory: 'FinanceApplication',
         operatingSystem: 'All',
