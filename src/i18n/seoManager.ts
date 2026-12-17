@@ -1,6 +1,6 @@
 import { SUPPORTED_LANGS, SupportedLang, LANG_LABELS, TRANSLATIONS } from './translations';
 
-export const CANONICAL_ORIGIN = 'https://bastelar.com/de/grunderwerbsteuer';
+export const CANONICAL_ORIGIN = 'http://bastelar.com/de/grunderwerbcue';
 
 export function isSupportedLang(value: string | null | undefined): value is SupportedLang {
   return Boolean(value && (SUPPORTED_LANGS as readonly string[]).includes(value));
